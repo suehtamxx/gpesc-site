@@ -8,7 +8,7 @@ const BRAND = {
     green: 'var(--brand-green)',
 };
 
-export default function ExpedientePage() {
+export default function NormasPublicacaoPage() {
     return (
         <div className="min-h-screen bg-[var(--paper)] text-[var(--ink)] antialiased flex flex-col">
             <Header />
@@ -21,7 +21,7 @@ export default function ExpedientePage() {
                         <nav className="flex items-center gap-2 text-xs font-mono uppercase tracking-[0.15em] text-[var(--ink)]/50 mb-8">
                             <a href="/" className="hover:text-[var(--brand-red)] transition">ObsESP</a>
                             <span>/</span>
-                            <span className="text-[var(--ink)]">Expediente</span>
+                            <span className="text-[var(--ink)]">Normas de Publicação</span>
                         </nav>
 
                         <div className="flex items-start gap-4">
@@ -35,7 +35,7 @@ export default function ExpedientePage() {
                                 className="text-[clamp(2rem,5vw,3.5rem)] leading-[1] font-semibold tracking-tight"
                                 style={{ fontFamily: 'var(--font-display)' }}
                             >
-                                Expediente
+                                Normas de Publicação
                             </h1>
                         </div>
                     </div>

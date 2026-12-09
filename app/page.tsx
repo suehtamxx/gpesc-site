@@ -45,15 +45,17 @@ export default function Home() {
           .from('boletins')
           .select('id, pdf_url')
           .eq('publicado', true)
+          .eq('ano', new Date().getFullYear())
+          .not('pdf_url', 'is', null)
           .order('created_at', { ascending: false })
           .limit(1)
-          .single();
+          .maybeSingle();
 
         if (error) {
           throw error;
         }
 
-        if (data) {
+        if (data?.pdf_url) {
           setLatestPubLink(data.pdf_url);
         }
       } catch (error) {
